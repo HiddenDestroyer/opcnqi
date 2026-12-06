@@ -1,0 +1,103 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Tool state and environments
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.codacy/
+.repowise/
+.codegraph/
+.serena/
+.impeccable/
+.history/
+.cache/
+
+# Test tooling state (the tests themselves are tracked; see ADR-0006)
+jest.config.*
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Agent files and instructions
+.agents/
+.claude/
+.codex/
+.cursor/
+.aider*
+.continue/
+.windsurf/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.github/copilot-instructions.md
+
+# Nested worktrees and checkouts
+.worktrees/
+worktrees/
+
+# Local helper scripts and work-in-progress documents
+scripts/local/
+local-scripts/
+*.local.sh
+docs/drafts/
+docs/plans/
+TODO.md
+ROADMAP.md
+PRD.md
+*_draft.md
+*DESIGN_BRIEF.md
+rewrite_report.md
+
+# Local review records and task state; scientific research records remain tracked.
+/THINGS_TO_DO_LEDGER.md
+/ALPHA_AUDIT_LEDGER.md
+/ALPHA_AUDIT_REPORT.md
+/ALPHA_IMPLEMENTATION_LEDGER.md
+/ALPHA_PR_DESCRIPTION.md
+/ALPHA_KNOWN_ISSUES.md
+tests/test_private_*.py
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config/local/*
+!config/local/.gitkeep
+compose.override.yaml
+compose.vps.yaml
+*.pem
+*.key
+
+# Runtime state and generated datasets/results
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+# user_data/ is Freqtrade's user directory: only the strategies and the
+# bind-mount placeholders are tracked; Freqtrade creates the rest on demand.
+user_data/*
+!user_data/strategies/
+!user_data/runtime/
+user_data/runtime/*
+!user_data/runtime/.gitkeep
+!user_data/runtime/jev/
+user_data/runtime/jev/*
+!user_data/runtime/jev/.gitkeep
+!user_data/data/
+user_data/data/*
+!user_data/data/.gitkeep
+!user_data/backtest_results/
+user_data/backtest_results/*
+!user_data/backtest_results/.gitkeep
+
+# Built GitHub Pages demo (pages/build.sh)
+build/
+/CODEX.md

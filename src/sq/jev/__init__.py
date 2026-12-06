@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+"""The Jev shadow/filter experiment: an optional, isolated entry observer.
+
+Jev never receives exchange credentials and has no role in order execution.
+`sq.jev.protocol` is the stdlib-only file contract shared with
+`user_data/strategies/H1JevShadow.py`; `sq.jev.providers` and `sq.jev.worker`
+build on it. Every module here imports only the standard library and `sq.jev`;
+offline analysis of Jev's records is research and lives in
+`sq.research.jev_evaluation`.
+"""
